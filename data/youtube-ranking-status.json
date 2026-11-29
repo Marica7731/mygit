@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-11-29T14:49:04.635Z",
-  "runId": "46274054057",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46274054057",
+  "attemptedAt": "2026-11-29T14:58:06.741Z",
+  "runId": "46274969489",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46274969489",
   "eventName": "workflow_dispatch",
-  "headSha": "d188e6199ea43a21599a519a801f65083a51658e",
+  "headSha": "08a70c2407be42f375b50ef69c84df868421d93e",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-11-29T14:40:27.034Z",
+  "lastSuccessfulGeneratedAt": "2026-11-29T14:50:20.086Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-11-29T14:48:24.145Z",
+    "generatedAt": "2026-11-29T14:57:33.529Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 1,
@@ -39,26 +39,33 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-11-29T14:47:51.652Z",
+    "generatedAt": "2026-11-29T14:57:01.483Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 244401,
+    "elapsedMs": 214983,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 117,
+    "clearedUntrustedLiveViewers": 114,
     "watchChecked": 120,
-    "watchChanged": 117,
+    "watchChanged": 122,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveItems": 4,
     "removedExplicitDirtyLiveSamples": [
       {
         "videoId": "CMzufw0judY",
         "title": "【 Karaoke #歌枠 】元プロが歌う24時間配信へようこそ🍊 #作業用BGM 【 #vtuber #vsinger 】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "jQKjEZYGjuk",
+        "title": "【#歌枠】富田林警察署 防犯広報大使就任前のドキドキ配信！【ボイトレVTuber / みかん先生】",
         "channelName": "みかんとボーカルノート",
         "durationText": "",
         "durationSeconds": null
@@ -69,10 +76,17 @@
         "channelName": "みかんとボーカルノート",
         "durationText": "",
         "durationSeconds": null
+      },
+      {
+        "videoId": "jQKjEZYGjuk",
+        "title": "【#歌枠】富田林警察署 防犯広報大使就任前のドキドキ配信！【ボイトレVTuber / みかん先生】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
       }
     ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 130,
-    "processedAt": "2026-11-29T14:48:25.409Z"
+    "subscriberItemsAfterClean": 127,
+    "processedAt": "2026-11-29T14:57:34.589Z"
   }
 }
