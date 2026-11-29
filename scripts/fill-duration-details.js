@@ -2,6 +2,7 @@
 
 const fs = require("node:fs/promises");
 const path = require("node:path");
+const { repairDuration } = require("../assets/ranking-duration");
 const { chromium } = require("playwright");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -170,7 +171,9 @@ function previousDurationsByVideoId(previousPayload) {
   const map = new Map();
   for (const item of allItems(previousPayload || {})) {
     if (!item.videoId || map.has(item.videoId)) continue;
-    const seconds = Number(item.durationSeconds) || parseDurationText(item.durationText);
+    const repaired = { ...item };
+    repairDuration(repaired);
+    const seconds = Number(repaired.durationSeconds) || parseDurationText(repaired.durationText);
     if (!Number.isFinite(seconds) || seconds <= 0) continue;
     map.set(item.videoId, seconds);
   }

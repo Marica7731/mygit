@@ -146,6 +146,7 @@
       throw new Error(`Invalid ranking data for ${selectedSnapshot || GROUP}`);
     }
     group.items = group.items.filter(isDisplayableItem);
+    for (const item of group.items) window.ytbRankingDuration.repairDuration(item);
     return rankingTransforms.reduce((payload, transform) => transform(payload), data);
   }
 

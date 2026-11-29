@@ -2,6 +2,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
+const { repairDuration } = require("../assets/ranking-duration");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_FILE = path.join(ROOT_DIR, "data", "youtube-ranking.json");
@@ -14,7 +15,11 @@ function main() {
 
   for (const item of allItems(payload)) {
     checked += 1;
-    if (normalizeDuration(item)) durationChanged += 1;
+    const recovered = repairDuration(item);
+    if (normalizeDuration(item) || recovered) {
+      if (recovered) item.searchableText = buildSearchableText(item);
+      durationChanged += 1;
+    }
     if (normalizeVideoStatus(item)) statusChanged += 1;
   }
 

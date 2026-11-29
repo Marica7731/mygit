@@ -2,6 +2,7 @@
 
 const fs = require("node:fs/promises");
 const path = require("node:path");
+const { repairDuration } = require("../assets/ranking-duration");
 const { chromium } = require("playwright");
 const { matchBlockedSource } = require("./blocked-vtuber-matcher");
 
@@ -780,6 +781,7 @@ async function scrapeSource(page, source, collectedAt) {
       collectedAt,
     };
 
+    repairDuration(baseItem);
     return {
       ...baseItem,
       statusType: deriveStatusType(baseItem),
