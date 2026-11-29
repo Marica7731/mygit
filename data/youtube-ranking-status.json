@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-11-29T10:10:37.638Z",
-  "runId": "46250282700",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46250282700",
+  "attemptedAt": "2026-11-29T10:20:26.244Z",
+  "runId": "46251123654",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46251123654",
   "eventName": "workflow_dispatch",
-  "headSha": "4326658206dc51cb90b9577ad9e99ec85af4d705",
+  "headSha": "332a07adcebeb2c771d892953366cf95e6f9417e",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-11-29T10:02:28.399Z",
+  "lastSuccessfulGeneratedAt": "2026-11-29T10:12:34.144Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-11-29T10:09:59.166Z",
+    "generatedAt": "2026-11-29T10:19:52.820Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 1,
@@ -28,7 +28,7 @@
     },
     "oembed": {
       "checked": 23,
-      "changed": 39,
+      "changed": 38,
       "failed": 1
     },
     "rateLimited": false,
@@ -39,25 +39,40 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-11-29T10:09:26.695Z",
+    "generatedAt": "2026-11-29T10:19:20.604Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 231661,
+    "elapsedMs": 222028,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 99,
+    "clearedUntrustedLiveViewers": 100,
     "watchChecked": 120,
-    "watchChanged": 116,
+    "watchChanged": 122,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 0,
-    "removedExplicitDirtyLiveSamples": [],
+    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveSamples": [
+      {
+        "videoId": "CMzufw0judY",
+        "title": "【 Karaoke #歌枠 】元プロが歌う24時間配信へようこそ🍊 #作業用BGM 【 #vtuber #vsinger 】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "CMzufw0judY",
+        "title": "【 Karaoke #歌枠 】元プロが歌う24時間配信へようこそ🍊 #作業用BGM 【 #vtuber #vsinger 】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      }
+    ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 122,
-    "processedAt": "2026-11-29T10:10:00.400Z"
+    "subscriberItemsAfterClean": 126,
+    "processedAt": "2026-11-29T10:19:53.909Z"
   }
 }
