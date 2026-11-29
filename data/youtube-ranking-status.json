@@ -1,26 +1,26 @@
 {
   "status": "success",
-  "attemptedAt": "2026-11-29T08:46:47.233Z",
-  "runId": "46243518825",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46243518825",
+  "attemptedAt": "2026-11-29T09:01:18.150Z",
+  "runId": "46244296983",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46244296983",
   "eventName": "workflow_dispatch",
-  "headSha": "6c5b244cdd3a7a0355a0e83741fa4d38fc4a8da3",
+  "headSha": "6ebec6f159fed5f3bbb871a1d3ab466fce46d958",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-11-29T08:38:26.148Z",
+  "lastSuccessfulGeneratedAt": "2026-11-29T08:51:54.014Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-11-29T08:46:07.930Z",
+    "generatedAt": "2026-11-29T09:00:42.115Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
+    "beforeMissing": 1,
     "afterMissing": 0,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
       "checked": 0,
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 25
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-11-29T08:45:39.398Z",
+    "generatedAt": "2026-11-29T09:00:12.850Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 235310,
+    "elapsedMs": 236666,
     "stoppedByRuntimeBudget": false,
     "clearedUntrustedLiveViewers": 99,
     "watchChecked": 120,
-    "watchChanged": 117,
+    "watchChanged": 119,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -73,6 +73,6 @@
     ],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 122,
-    "processedAt": "2026-11-29T08:46:09.148Z"
+    "processedAt": "2026-11-29T09:00:43.590Z"
   }
 }
