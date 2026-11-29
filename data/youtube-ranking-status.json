@@ -1,51 +1,51 @@
 {
   "status": "success",
-  "attemptedAt": "2026-11-29T06:42:23.552Z",
-  "runId": "46234037780",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46234037780",
+  "attemptedAt": "2026-11-29T06:52:47.067Z",
+  "runId": "46234790746",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46234790746",
   "eventName": "workflow_dispatch",
-  "headSha": "035c087c5ac5fca2065114fa5f50ced2d1c25f3f",
+  "headSha": "72f020878131d1ba890b7c86b3bcd92f20ab84e9",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-11-29T06:34:22.707Z",
+  "lastSuccessfulGeneratedAt": "2026-11-29T06:44:24.724Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-11-29T06:41:45.022Z",
+    "generatedAt": "2026-11-29T06:52:08.071Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 3,
-    "afterMissing": 3,
+    "beforeMissing": 0,
+    "afterMissing": 0,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 3,
-      "changed": 3
+      "checked": 0,
+      "changed": 0
     },
     "watch": {
-      "checked": 3,
+      "checked": 0,
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 45,
-      "failed": 0
+      "checked": 23,
+      "changed": 44,
+      "failed": 1
     },
     "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 30
+    "youtubeRequestsStarted": 24
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-11-29T06:41:04.117Z",
+    "generatedAt": "2026-11-29T06:51:39.590Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 233197,
+    "elapsedMs": 239799,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 102,
+    "clearedUntrustedLiveViewers": 99,
     "watchChecked": 120,
     "watchChanged": 116,
     "channelChecked": 0,
@@ -72,7 +72,7 @@
       }
     ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 122,
-    "processedAt": "2026-11-29T06:41:46.181Z"
+    "subscriberItemsAfterClean": 123,
+    "processedAt": "2026-11-29T06:52:09.377Z"
   }
 }
