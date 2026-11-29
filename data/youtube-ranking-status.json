@@ -1,29 +1,29 @@
 {
   "status": "success",
-  "attemptedAt": "2026-11-29T10:00:31.201Z",
-  "runId": "46249479485",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46249479485",
+  "attemptedAt": "2026-11-29T10:10:37.638Z",
+  "runId": "46250282700",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46250282700",
   "eventName": "workflow_dispatch",
-  "headSha": "d65d05071fc24d885a06d9aa556d526466fc5236",
+  "headSha": "4326658206dc51cb90b9577ad9e99ec85af4d705",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-11-29T09:52:28.594Z",
+  "lastSuccessfulGeneratedAt": "2026-11-29T10:02:28.399Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-11-29T09:59:47.715Z",
+    "generatedAt": "2026-11-29T10:09:59.166Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
@@ -35,44 +35,29 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-11-29T09:59:19.487Z",
+    "generatedAt": "2026-11-29T10:09:26.695Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 229851,
+    "elapsedMs": 231661,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 93,
+    "clearedUntrustedLiveViewers": 99,
     "watchChecked": 120,
-    "watchChanged": 117,
+    "watchChanged": 116,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 2,
-    "removedExplicitDirtyLiveSamples": [
-      {
-        "videoId": "CMzufw0judY",
-        "title": "【 Karaoke #歌枠 】元プロが歌う24時間配信へようこそ🍊 #作業用BGM 【 #vtuber #vsinger 】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      },
-      {
-        "videoId": "CMzufw0judY",
-        "title": "【 Karaoke #歌枠 】元プロが歌う24時間配信へようこそ🍊 #作業用BGM 【 #vtuber #vsinger 】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      }
-    ],
+    "removedExplicitDirtyLiveItems": 0,
+    "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 124,
-    "processedAt": "2026-11-29T10:00:05.806Z"
+    "subscriberItemsAfterClean": 122,
+    "processedAt": "2026-11-29T10:10:00.400Z"
   }
 }
