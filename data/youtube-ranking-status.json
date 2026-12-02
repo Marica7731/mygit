@@ -1,29 +1,29 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-02T12:03:35.539Z",
-  "runId": "46875956376",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46875956376",
+  "attemptedAt": "2026-12-02T12:14:11.530Z",
+  "runId": "46877600303",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/46877600303",
   "eventName": "workflow_dispatch",
-  "headSha": "77c64c070fe4a35fd7f986c01a6a4af74041b870",
+  "headSha": "4fa9222e0ae96573351be0ee32887628b638ea7c",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-02T11:55:50.519Z",
+  "lastSuccessfulGeneratedAt": "2026-12-02T12:05:55.195Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-02T12:03:04.546Z",
+    "generatedAt": "2026-12-02T12:13:33.399Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-02T12:02:36.157Z",
+    "generatedAt": "2026-12-02T12:13:00.894Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 221809,
+    "elapsedMs": 233893,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 108,
+    "clearedUntrustedLiveViewers": 126,
     "watchChecked": 120,
-    "watchChanged": 120,
+    "watchChanged": 122,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -58,6 +58,6 @@
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 136,
-    "processedAt": "2026-12-02T12:03:05.600Z"
+    "processedAt": "2026-12-02T12:13:34.646Z"
   }
 }
