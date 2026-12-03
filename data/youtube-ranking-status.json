@@ -1,43 +1,53 @@
 {
-  "status": "success",
-  "attemptedAt": "2026-12-03T14:57:19.595Z",
-  "runId": "47131025367",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/47131025367",
+  "status": "failed",
+  "attemptedAt": "2026-12-03T15:08:14.697Z",
+  "runId": "47133003995",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/47133003995",
   "eventName": "workflow_dispatch",
-  "headSha": "e0dab4020a61b80ce9d0b0d403e4a70cf2806d9a",
-  "message": "ranking update passed",
-  "failedStep": "",
+  "headSha": "f66182387fb60322242b5c740b65f444f3550c9d",
+  "message": "Validate ranking data after retry failed",
+  "failedStep": "Validate ranking data after retry",
   "lastSuccessfulGeneratedAt": "2026-12-03T14:49:29.428Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-03T14:56:47.568Z",
+    "generatedAt": "2026-12-03T15:08:12.781Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 1,
-    "afterMissing": 1,
+    "beforeMissing": 0,
+    "afterMissing": 0,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 1,
-      "changed": 1
+      "checked": 0,
+      "changed": 0
     },
     "watch": {
-      "checked": 1,
+      "checked": 0,
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 39,
+      "checked": 0,
+      "changed": 0,
       "failed": 0
     },
     "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 26
+    "youtubeRequestsStarted": 0
   },
-  "failureDiagnostics": null,
+  "failureDiagnostics": {
+    "rateLimited": false,
+    "rateLimitSource": "",
+    "retryAfter": "",
+    "blockedUntil": "",
+    "youtubeRequestsStarted": 0,
+    "candidateGeneratedAt": "2026-12-03T15:03:33.139Z",
+    "todayVideos": 0,
+    "todayWithViews": 0,
+    "todayMissingViews": 0
+  },
   "liveDetailPostProcess": {
     "generatedAt": "2026-12-03T14:56:15.511Z",
     "limit": 120,
