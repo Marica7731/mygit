@@ -1,26 +1,26 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-04T14:54:37.722Z",
-  "runId": "47357472400",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/47357472400",
+  "attemptedAt": "2026-12-04T15:05:54.351Z",
+  "runId": "47359264432",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/47359264432",
   "eventName": "workflow_dispatch",
-  "headSha": "c02ae54b9887b2bd28210cd3d3fe2cbfa41336a3",
+  "headSha": "7a5c1f104b16ec533d9c590162a97de5acd619e6",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-04T14:46:56.300Z",
+  "lastSuccessfulGeneratedAt": "2026-12-04T14:58:02.076Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-04T14:54:08.962Z",
+    "generatedAt": "2026-12-04T15:05:17.282Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
+    "beforeMissing": 1,
     "afterMissing": 0,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
       "checked": 0,
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 25
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-04T14:53:40.694Z",
+    "generatedAt": "2026-12-04T15:04:47.727Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 216513,
+    "elapsedMs": 217508,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 123,
+    "clearedUntrustedLiveViewers": 124,
     "watchChecked": 120,
-    "watchChanged": 121,
+    "watchChanged": 122,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -58,6 +58,6 @@
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 133,
-    "processedAt": "2026-12-04T14:54:09.891Z"
+    "processedAt": "2026-12-04T15:05:21.693Z"
   }
 }
