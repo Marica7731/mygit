@@ -1,63 +1,53 @@
 {
-  "status": "failed",
-  "attemptedAt": "2026-12-10T09:20:18.265Z",
-  "runId": "48513412455",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48513412455",
+  "status": "success",
+  "attemptedAt": "2026-12-10T09:41:27.333Z",
+  "runId": "48515648795",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48515648795",
   "eventName": "workflow_dispatch",
-  "headSha": "cc5400c6dadd9a7561805c3ea6e2a3b0279a0560",
-  "message": "Install Playwright Chromium failed",
-  "failedStep": "Install Playwright Chromium",
-  "lastSuccessfulGeneratedAt": "2026-12-10T09:10:33.193Z",
+  "headSha": "49e457d08a1dd1de2181708a3fe2fced6178adbc",
+  "message": "ranking update passed",
+  "failedStep": "",
+  "lastSuccessfulGeneratedAt": "2026-12-10T09:33:30.005Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-10T09:17:59.822Z",
+    "generatedAt": "2026-12-10T09:40:53.456Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 3,
-    "afterMissing": 3,
+    "beforeMissing": 4,
+    "afterMissing": 4,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 3,
-      "changed": 3
+      "checked": 4,
+      "changed": 4
     },
     "watch": {
-      "checked": 3,
+      "checked": 4,
       "changed": 0
     },
     "oembed": {
       "checked": 24,
-      "changed": 38,
+      "changed": 40,
       "failed": 0
     },
     "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 30
+    "youtubeRequestsStarted": 32
   },
-  "failureDiagnostics": {
-    "rateLimited": false,
-    "rateLimitSource": "",
-    "retryAfter": "",
-    "blockedUntil": "",
-    "youtubeRequestsStarted": 30,
-    "candidateGeneratedAt": "2026-12-10T09:10:33.193Z",
-    "todayVideos": 494,
-    "todayWithViews": 491,
-    "todayMissingViews": 3
-  },
+  "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-10T09:17:19.891Z",
+    "generatedAt": "2026-12-10T09:40:10.629Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 221010,
+    "elapsedMs": 213994,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 92,
+    "clearedUntrustedLiveViewers": 98,
     "watchChecked": 120,
-    "watchChanged": 120,
+    "watchChanged": 110,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -67,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 126,
-    "processedAt": "2026-12-10T09:18:01.045Z"
+    "subscriberItemsAfterClean": 123,
+    "processedAt": "2026-12-10T09:40:54.536Z"
   }
 }
