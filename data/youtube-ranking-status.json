@@ -1,15 +1,15 @@
 {
-  "status": "failed",
-  "attemptedAt": "2026-12-10T21:09:41.667Z",
-  "runId": "48648100810",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48648100810",
+  "status": "success",
+  "attemptedAt": "2026-12-10T21:29:12.542Z",
+  "runId": "48650556258",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48650556258",
   "eventName": "workflow_dispatch",
-  "headSha": "ce3124952f7257bfd2c01c8f2c7f5ea49213eae0",
-  "message": "Install Playwright Chromium failed",
-  "failedStep": "Install Playwright Chromium",
-  "lastSuccessfulGeneratedAt": "2026-12-10T20:59:48.551Z",
+  "headSha": "0c5c47d8bb51f70dd580f059b6b3482035b13049",
+  "message": "ranking update passed",
+  "failedStep": "",
+  "lastSuccessfulGeneratedAt": "2026-12-10T21:22:56.864Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-10T21:05:08.314Z",
+    "generatedAt": "2026-12-10T21:28:40.615Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 3,
@@ -37,27 +37,17 @@
     "rateLimitSource": "",
     "youtubeRequestsStarted": 30
   },
-  "failureDiagnostics": {
-    "rateLimited": false,
-    "rateLimitSource": "",
-    "retryAfter": "",
-    "blockedUntil": "",
-    "youtubeRequestsStarted": 30,
-    "candidateGeneratedAt": "2026-12-10T20:59:48.551Z",
-    "todayVideos": 503,
-    "todayWithViews": 500,
-    "todayMissingViews": 3
-  },
+  "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-10T21:04:29.670Z",
+    "generatedAt": "2026-12-10T21:28:00.889Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 100604,
+    "elapsedMs": 118538,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 35,
-    "watchChecked": 55,
-    "watchChanged": 57,
+    "clearedUntrustedLiveViewers": 46,
+    "watchChecked": 67,
+    "watchChanged": 62,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -67,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 58,
-    "processedAt": "2026-12-10T21:05:09.180Z"
+    "subscriberItemsAfterClean": 69,
+    "processedAt": "2026-12-10T21:28:41.668Z"
   }
 }
