@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-11T16:43:42.763Z",
-  "runId": "48827011412",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48827011412",
+  "attemptedAt": "2026-12-11T16:55:47.609Z",
+  "runId": "48828911226",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48828911226",
   "eventName": "workflow_dispatch",
-  "headSha": "421797a5d90394d61c4fc7596405d011461af0a0",
+  "headSha": "ea71f022df80cd3b1d4bf122b2afc3147063a257",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-11T16:38:06.590Z",
+  "lastSuccessfulGeneratedAt": "2026-12-11T16:47:56.521Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-11T16:43:14.185Z",
+    "generatedAt": "2026-12-11T16:55:14.929Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 2,
@@ -19,45 +19,45 @@
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 2,
+      "changed": 2
     },
     "watch": {
-      "checked": 0,
+      "checked": 2,
       "changed": 0
     },
     "oembed": {
-      "checked": 0,
-      "changed": 0,
+      "checked": 24,
+      "changed": 41,
       "failed": 0
     },
-    "rateLimited": true,
+    "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "watch HTML",
-    "youtubeRequestsStarted": 1
+    "rateLimitSource": "",
+    "youtubeRequestsStarted": 28
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-11T16:43:13.028Z",
+    "generatedAt": "2026-12-11T16:54:39.584Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 118638,
+    "elapsedMs": 214908,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 107,
+    "clearedUntrustedLiveViewers": 101,
     "watchChecked": 120,
-    "watchChanged": 0,
+    "watchChanged": 121,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
-    "clearedLiveDurationItems": 0,
+    "clearedLiveDurationItems": 2,
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 117,
-    "processedAt": "2026-12-11T16:43:14.583Z"
+    "subscriberItemsAfterClean": 122,
+    "processedAt": "2026-12-11T16:55:15.986Z"
   }
 }
