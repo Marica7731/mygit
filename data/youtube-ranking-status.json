@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-12T13:32:32.311Z",
-  "runId": "48979607010",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48979607010",
+  "attemptedAt": "2026-12-12T13:44:47.432Z",
+  "runId": "48980556825",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48980556825",
   "eventName": "workflow_dispatch",
-  "headSha": "3ffd016fa7542c8f7104110a3cc05569b034abf9",
+  "headSha": "540a7ba452913adcdadb2980ef5f9439682ad52a",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-12T13:26:47.258Z",
+  "lastSuccessfulGeneratedAt": "2026-12-12T13:36:20.708Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-12T13:32:02.300Z",
+    "generatedAt": "2026-12-12T13:44:06.972Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 1,
@@ -19,60 +19,45 @@
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
-      "checked": 0,
-      "changed": 0,
+      "checked": 24,
+      "changed": 45,
       "failed": 0
     },
-    "rateLimited": true,
+    "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "watch HTML",
-    "youtubeRequestsStarted": 1
+    "rateLimitSource": "",
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-12T13:32:01.112Z",
+    "generatedAt": "2026-12-12T13:43:34.377Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 119816,
+    "elapsedMs": 236689,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 123,
+    "clearedUntrustedLiveViewers": 125,
     "watchChecked": 120,
-    "watchChanged": 0,
+    "watchChanged": 115,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 2,
-    "removedExplicitDirtyLiveSamples": [
-      {
-        "videoId": "6dEc72_rqAo",
-        "title": "【生誕祭歌枠】㊗️今年もこの日がやってきた！！！【ボイトレVTuber / みかん先生】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      },
-      {
-        "videoId": "6dEc72_rqAo",
-        "title": "【生誕祭歌枠】㊗️今年もこの日がやってきた！！！【ボイトレVTuber / みかん先生】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      }
-    ],
+    "removedExplicitDirtyLiveItems": 0,
+    "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 130,
-    "processedAt": "2026-12-12T13:32:02.704Z"
+    "subscriberItemsAfterClean": 133,
+    "processedAt": "2026-12-12T13:44:08.250Z"
   }
 }
