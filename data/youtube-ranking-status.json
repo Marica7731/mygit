@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-12T16:04:29.542Z",
-  "runId": "48994401237",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48994401237",
+  "attemptedAt": "2026-12-12T16:14:42.720Z",
+  "runId": "48995429634",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48995429634",
   "eventName": "workflow_dispatch",
-  "headSha": "963127f4250979b5e0b2eecdb832af412c9360ad",
+  "headSha": "e250b8c64fd99bf966936e262748b8da5f8c9f62",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-12T15:56:52.826Z",
+  "lastSuccessfulGeneratedAt": "2026-12-12T16:06:42.247Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-12T16:03:55.587Z",
+    "generatedAt": "2026-12-12T16:14:10.391Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 0,
@@ -28,7 +28,7 @@
     },
     "oembed": {
       "checked": 24,
-      "changed": 43,
+      "changed": 41,
       "failed": 0
     },
     "rateLimited": false,
@@ -39,25 +39,40 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-12T16:03:27.191Z",
+    "generatedAt": "2026-12-12T16:13:42.047Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 205695,
+    "elapsedMs": 226069,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 111,
+    "clearedUntrustedLiveViewers": 107,
     "watchChecked": 120,
-    "watchChanged": 118,
+    "watchChanged": 108,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 0,
-    "removedExplicitDirtyLiveSamples": [],
+    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveSamples": [
+      {
+        "videoId": "6dEc72_rqAo",
+        "title": "【生誕祭歌枠】㊗️今年もこの日がやってきた！！！【ボイトレVTuber / みかん先生】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "6dEc72_rqAo",
+        "title": "【生誕祭歌枠】㊗️今年もこの日がやってきた！！！【ボイトレVTuber / みかん先生】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      }
+    ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 126,
-    "processedAt": "2026-12-12T16:03:56.684Z"
+    "subscriberItemsAfterClean": 122,
+    "processedAt": "2026-12-12T16:14:11.350Z"
   }
 }
