@@ -1,49 +1,49 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-12T03:15:40.603Z",
-  "runId": "48923291645",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48923291645",
+  "attemptedAt": "2026-12-12T03:25:42.504Z",
+  "runId": "48924275018",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/48924275018",
   "eventName": "workflow_dispatch",
-  "headSha": "e4542972f5276beae8aac19cf49bc966c63b20f0",
+  "headSha": "894769bdc5d0eb1f803835ec43b88c2d2fc8be7f",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-12T03:08:32.748Z",
+  "lastSuccessfulGeneratedAt": "2026-12-12T03:18:30.670Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-12T03:15:08.618Z",
+    "generatedAt": "2026-12-12T03:25:12.014Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
       "checked": 24,
-      "changed": 47,
+      "changed": 42,
       "failed": 0
     },
     "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-12T03:14:40.295Z",
+    "generatedAt": "2026-12-12T03:24:39.953Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 172017,
+    "elapsedMs": 182550,
     "stoppedByRuntimeBudget": false,
     "clearedUntrustedLiveViewers": 71,
     "watchChecked": 98,
@@ -58,6 +58,6 @@
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 103,
-    "processedAt": "2026-12-12T03:15:09.704Z"
+    "processedAt": "2026-12-12T03:25:12.992Z"
   }
 }
