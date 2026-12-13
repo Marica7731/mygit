@@ -124,7 +124,12 @@ function main() {
     sourceCacheGeneratedAt: windows.snapshotUnion.cache.sourceCacheGeneratedAt || windows.snapshotUnion.cache.generatedAt,
   }));
 
+  const monthLabelsRefreshed = refreshRelativePublicationAge(monthGroup.items, windowEnd, payload.locale);
+
   fs.writeFileSync(DATA_FILE, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
+  console.log(
+    `[ranking-age] refreshed relative publish labels month=${monthLabelsRefreshed}`,
+  );
   console.log(
     `[ranking-windows] timezone=${WINDOW_TIME_ZONE} month=${monthItems.length} ` +
       `week=${weekItems.length} rawPool=${currentRawItemCount} ` +
@@ -133,6 +138,75 @@ function main() {
   );
 }
 
+function refreshRelativePublicationAge(items, referenceMs, fallbackLocale) {
+  if (!Array.isArray(items) || !Number.isFinite(referenceMs)) return 0;
+
+  const relativePattern =
+    /(?:\b\d+(?:[.,]\d+)?\s*(?:seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|weeks?|months?|years?)\s+ago\b|\d+(?:[.,]\d+)?\s*(?:秒|分|時間|小时|小時|分钟|分鐘|天|日|周|週|星期|週間|か月|ヶ月|个月|個月|月|年)\s*前)/i;
+  const minuteMs = 60 * 1000;
+  const hourMs = 60 * minuteMs;
+  const dayMs = 24 * hourMs;
+  const formatters = new Map();
+  let refreshed = 0;
+
+  for (const item of items) {
+    const text = String(item?.publishedText || "");
+    const timestamp = Number(item?.publishedTimestamp);
+    if (!text || !Number.isFinite(timestamp) || timestamp <= 0 || timestamp > referenceMs) continue;
+
+    const relative = text.match(relativePattern);
+    if (!relative) continue;
+
+    const ageMs = referenceMs - timestamp;
+    let unit;
+    let amount;
+    if (ageMs < minuteMs) {
+      unit = "second";
+      amount = Math.max(1, Math.floor(ageMs / 1000));
+    } else if (ageMs < hourMs) {
+      unit = "minute";
+      amount = Math.floor(ageMs / minuteMs);
+    } else if (ageMs < dayMs) {
+      unit = "hour";
+      amount = Math.floor(ageMs / hourMs);
+    } else if (ageMs < 7 * dayMs) {
+      unit = "day";
+      amount = Math.floor(ageMs / dayMs);
+    } else if (ageMs < 30 * dayMs) {
+      unit = "week";
+      amount = Math.floor(ageMs / (7 * dayMs));
+    } else if (ageMs < 365 * dayMs) {
+      unit = "month";
+      amount = Math.floor(ageMs / (30 * dayMs));
+    } else {
+      unit = "year";
+      amount = Math.floor(ageMs / (365 * dayMs));
+    }
+
+    const locale = /\bago\b/i.test(relative[0])
+      ? "en"
+      : /(?:時間|週間|か月|ヶ月|配信|公開|再生)/.test(text)
+        ? "ja-JP"
+        : /(?:小时|小時|分钟|分鐘|天前|周前|週前|星期前|个月|個月)/.test(relative[0])
+          ? "zh-CN"
+          : fallbackLocale || "zh-CN";
+    let formatter = formatters.get(locale);
+    if (!formatter) {
+      formatter = new Intl.RelativeTimeFormat(locale, { numeric: "always" });
+      formatters.set(locale, formatter);
+    }
+
+    const formatted = formatter.format(-amount, unit);
+    const nextText =
+      text.slice(0, relative.index) + formatted + text.slice(relative.index + relative[0].length);
+    if (nextText !== text) {
+      item.publishedText = nextText;
+      refreshed += 1;
+    }
+  }
+
+  return refreshed;
+}
 function finiteCount(value, fallback) {
   const number = Number(value);
   return Number.isFinite(number) && number >= 0 ? number : fallback;
