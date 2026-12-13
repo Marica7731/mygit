@@ -1,43 +1,53 @@
 {
-  "status": "success",
-  "attemptedAt": "2026-12-13T05:59:23.901Z",
-  "runId": "49073695291",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49073695291",
+  "status": "failed",
+  "attemptedAt": "2026-12-13T06:14:40.039Z",
+  "runId": "49074525563",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49074525563",
   "eventName": "workflow_dispatch",
-  "headSha": "772536658f460546eb9835468a92bc366136c706",
-  "message": "ranking update passed",
-  "failedStep": "",
+  "headSha": "da5c41811b9de0f5fdf1ae2bf93c9a98b9372833",
+  "message": "Validate duration data failed (YouTube HTTP 429; circuit opened)",
+  "failedStep": "Validate duration data",
   "lastSuccessfulGeneratedAt": "2026-12-13T05:51:57.074Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-13T05:58:52.530Z",
+    "generatedAt": "2026-12-13T06:14:36.939Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 2,
-    "afterMissing": 2,
+    "beforeMissing": 3,
+    "afterMissing": 3,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 2,
-      "changed": 2
+      "checked": 0,
+      "changed": 0
     },
     "watch": {
-      "checked": 2,
+      "checked": 0,
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 40,
+      "checked": 0,
+      "changed": 0,
       "failed": 0
     },
-    "rateLimited": false,
+    "rateLimited": true,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "",
-    "youtubeRequestsStarted": 28
+    "rateLimitSource": "watch HTML",
+    "youtubeRequestsStarted": 1
   },
-  "failureDiagnostics": null,
+  "failureDiagnostics": {
+    "rateLimited": true,
+    "rateLimitSource": "watch HTML",
+    "retryAfter": "",
+    "blockedUntil": "",
+    "youtubeRequestsStarted": 1,
+    "candidateGeneratedAt": "2026-12-13T06:02:15.103Z",
+    "todayVideos": 546,
+    "todayWithViews": 543,
+    "todayMissingViews": 3
+  },
   "liveDetailPostProcess": {
     "generatedAt": "2026-12-13T05:58:16.889Z",
     "limit": 120,
