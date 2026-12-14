@@ -1,53 +1,53 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-14T20:30:42.914Z",
-  "runId": "49384230960",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49384230960",
+  "attemptedAt": "2026-12-14T20:40:46.126Z",
+  "runId": "49386277056",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49386277056",
   "eventName": "workflow_dispatch",
-  "headSha": "ad03e13fc2be8a700afe90b617199a2288f4107e",
+  "headSha": "c8c2412f36cbbdc3d797cc66edc86714213778ae",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-14T20:24:26.645Z",
+  "lastSuccessfulGeneratedAt": "2026-12-14T20:34:45.381Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-14T20:30:06.203Z",
+    "generatedAt": "2026-12-14T20:40:16.976Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 1,
-    "afterMissing": 1,
+    "beforeMissing": 2,
+    "afterMissing": 2,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 1,
-      "changed": 1
+      "checked": 2,
+      "changed": 2
     },
     "watch": {
-      "checked": 1,
+      "checked": 2,
       "changed": 0
     },
     "oembed": {
       "checked": 24,
-      "changed": 35,
+      "changed": 37,
       "failed": 0
     },
     "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 26
+    "youtubeRequestsStarted": 28
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-14T20:29:33.547Z",
+    "generatedAt": "2026-12-14T20:39:41.521Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 117992,
+    "elapsedMs": 116699,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 42,
-    "watchChecked": 62,
-    "watchChanged": 54,
+    "clearedUntrustedLiveViewers": 46,
+    "watchChecked": 70,
+    "watchChanged": 64,
     "channelChecked": 1,
     "channelChanged": 0
   },
@@ -57,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 62,
-    "processedAt": "2026-12-14T20:30:07.415Z"
+    "subscriberItemsAfterClean": 70,
+    "processedAt": "2026-12-14T20:40:17.876Z"
   }
 }
