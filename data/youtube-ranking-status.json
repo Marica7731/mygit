@@ -1,15 +1,15 @@
 {
-  "status": "success",
-  "attemptedAt": "2026-12-15T08:57:14.654Z",
-  "runId": "49501186706",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49501186706",
+  "status": "failed",
+  "attemptedAt": "2026-12-15T09:05:52.265Z",
+  "runId": "49502868982",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49502868982",
   "eventName": "workflow_dispatch",
-  "headSha": "cea86dda5dccefb3ccad274be4a33daf2a77848e",
-  "message": "ranking update passed",
-  "failedStep": "",
+  "headSha": "d36555876bd14e15ee3a79cd800945728ab371f9",
+  "message": "previous ranking step failed; today viewCount 155/156 (<240)",
+  "failedStep": "previous ranking step",
   "lastSuccessfulGeneratedAt": "2026-12-15T08:49:58.259Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-15T08:56:36.505Z",
+    "generatedAt": "2026-12-15T09:05:30.000Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 1,
@@ -37,7 +37,17 @@
     "rateLimitSource": "",
     "youtubeRequestsStarted": 26
   },
-  "failureDiagnostics": null,
+  "failureDiagnostics": {
+    "rateLimited": false,
+    "rateLimitSource": "",
+    "retryAfter": "",
+    "blockedUntil": "",
+    "youtubeRequestsStarted": 26,
+    "candidateGeneratedAt": "2026-12-15T09:00:02.273Z",
+    "todayVideos": 156,
+    "todayWithViews": 155,
+    "todayMissingViews": 1
+  },
   "liveDetailPostProcess": {
     "generatedAt": "2026-12-15T08:56:04.841Z",
     "limit": 120,
