@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-16T14:44:52.573Z",
-  "runId": "49822112607",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49822112607",
+  "attemptedAt": "2026-12-16T14:57:38.686Z",
+  "runId": "49824243900",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49824243900",
   "eventName": "workflow_dispatch",
-  "headSha": "0d1295251205383371e4a5f0a937e57660ef94c9",
+  "headSha": "2fc7e9bc3930f4e63e5063777253b8233371aeda",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-16T14:39:16.882Z",
+  "lastSuccessfulGeneratedAt": "2026-12-16T14:49:25.393Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-16T14:44:21.913Z",
+    "generatedAt": "2026-12-16T14:57:01.949Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 3,
@@ -19,60 +19,45 @@
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 3,
+      "changed": 3
     },
     "watch": {
-      "checked": 0,
+      "checked": 3,
       "changed": 0
     },
     "oembed": {
-      "checked": 0,
-      "changed": 0,
+      "checked": 24,
+      "changed": 41,
       "failed": 0
     },
-    "rateLimited": true,
+    "rateLimited": false,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "watch HTML",
-    "youtubeRequestsStarted": 1
+    "rateLimitSource": "",
+    "youtubeRequestsStarted": 30
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-16T14:44:20.833Z",
+    "generatedAt": "2026-12-16T14:56:22.583Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 118649,
+    "elapsedMs": 229043,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 132,
+    "clearedUntrustedLiveViewers": 135,
     "watchChecked": 120,
-    "watchChanged": 0,
+    "watchChanged": 111,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 2,
-    "removedExplicitDirtyLiveSamples": [
-      {
-        "videoId": "Z5zPsgULD-Q",
-        "title": "【歌枠/Karaoke】落ち着きたいときに聴きたい！快眠歌枠【ボイトレVTuber / みかん先生 / JP VTuber 】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      },
-      {
-        "videoId": "Z5zPsgULD-Q",
-        "title": "【歌枠/Karaoke】落ち着きたいときに聴きたい！快眠歌枠【ボイトレVTuber / みかん先生 / JP VTuber 】",
-        "channelName": "みかんとボーカルノート",
-        "durationText": "",
-        "durationSeconds": null
-      }
-    ],
+    "removedExplicitDirtyLiveItems": 0,
+    "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 113,
-    "processedAt": "2026-12-16T14:44:22.353Z"
+    "subscriberItemsAfterClean": 133,
+    "processedAt": "2026-12-16T14:57:03.187Z"
   }
 }
