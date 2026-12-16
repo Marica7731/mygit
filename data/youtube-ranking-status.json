@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-16T12:46:39.964Z",
-  "runId": "49798422145",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49798422145",
+  "attemptedAt": "2026-12-16T12:56:14.353Z",
+  "runId": "49800239538",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/49800239538",
   "eventName": "workflow_dispatch",
-  "headSha": "8fa7d8e325f872670ad6fdf4c02cf6b89031b0dc",
+  "headSha": "0062494a8210f1540ddb984f1023634770415feb",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-16T12:38:53.330Z",
+  "lastSuccessfulGeneratedAt": "2026-12-16T12:48:46.557Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-16T12:46:09.175Z",
+    "generatedAt": "2026-12-16T12:55:44.281Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 3,
@@ -28,7 +28,7 @@
     },
     "oembed": {
       "checked": 24,
-      "changed": 39,
+      "changed": 41,
       "failed": 0
     },
     "rateLimited": false,
@@ -39,25 +39,40 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-16T12:45:30.311Z",
+    "generatedAt": "2026-12-16T12:55:04.572Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 214799,
+    "elapsedMs": 196231,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 130,
+    "clearedUntrustedLiveViewers": 134,
     "watchChecked": 120,
-    "watchChanged": 109,
+    "watchChanged": 113,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 0,
-    "removedExplicitDirtyLiveSamples": [],
+    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveSamples": [
+      {
+        "videoId": "Z5zPsgULD-Q",
+        "title": "【歌枠/Karaoke】落ち着きたいときに聴きたい！快眠歌枠【ボイトレVTuber / みかん先生 / JP VTuber 】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "Z5zPsgULD-Q",
+        "title": "【歌枠/Karaoke】落ち着きたいときに聴きたい！快眠歌枠【ボイトレVTuber / みかん先生 / JP VTuber 】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      }
+    ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 133,
-    "processedAt": "2026-12-16T12:46:10.115Z"
+    "subscriberItemsAfterClean": 134,
+    "processedAt": "2026-12-16T12:55:45.329Z"
   }
 }
