@@ -1,29 +1,29 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-21T22:45:06.423Z",
-  "runId": "50916365620",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/50916365620",
+  "attemptedAt": "2026-12-21T22:55:05.936Z",
+  "runId": "50918157148",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/50918157148",
   "eventName": "workflow_dispatch",
-  "headSha": "f33dd2db6985fe02d087beeb4aa19add652d8709",
+  "headSha": "679b3ee02bba5b69718265d4655f5cde1adfd1a9",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-21T22:38:34.426Z",
+  "lastSuccessfulGeneratedAt": "2026-12-21T22:48:35.121Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-21T22:44:31.743Z",
+    "generatedAt": "2026-12-21T22:54:29.330Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-21T22:44:03.294Z",
+    "generatedAt": "2026-12-21T22:53:57.654Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 142932,
+    "elapsedMs": 134071,
     "stoppedByRuntimeBudget": false,
     "clearedUntrustedLiveViewers": 55,
-    "watchChecked": 76,
-    "watchChanged": 68,
+    "watchChecked": 75,
+    "watchChanged": 69,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -58,6 +58,6 @@
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 77,
-    "processedAt": "2026-12-21T22:44:32.941Z"
+    "processedAt": "2026-12-21T22:54:30.550Z"
   }
 }
