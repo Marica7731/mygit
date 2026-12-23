@@ -1,53 +1,53 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-23T08:19:21.815Z",
-  "runId": "51283809287",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51283809287",
+  "attemptedAt": "2026-12-23T08:28:37.212Z",
+  "runId": "51285641823",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51285641823",
   "eventName": "workflow_dispatch",
-  "headSha": "e772db87b5a3634af2516205a95e3be7daf59c78",
+  "headSha": "dc59c4dbd47be7ed4cc24d68a2bbc8b12468d9e8",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-23T08:12:53.804Z",
+  "lastSuccessfulGeneratedAt": "2026-12-23T08:23:38.627Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-23T08:18:56.626Z",
+    "generatedAt": "2026-12-23T08:28:09.757Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 1,
-    "afterMissing": 1,
+    "beforeMissing": 2,
+    "afterMissing": 2,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 1,
-      "changed": 1
+      "checked": 0,
+      "changed": 0
     },
     "watch": {
-      "checked": 1,
+      "checked": 0,
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 43,
+      "checked": 0,
+      "changed": 0,
       "failed": 0
     },
-    "rateLimited": false,
+    "rateLimited": true,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "",
-    "youtubeRequestsStarted": 26
+    "rateLimitSource": "watch HTML",
+    "youtubeRequestsStarted": 1
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-23T08:18:25.023Z",
+    "generatedAt": "2026-12-23T08:28:08.652Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 155353,
+    "elapsedMs": 93265,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 68,
-    "watchChecked": 91,
-    "watchChanged": 83,
+    "clearedUntrustedLiveViewers": 70,
+    "watchChecked": 94,
+    "watchChanged": 0,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -57,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 91,
-    "processedAt": "2026-12-23T08:18:57.453Z"
+    "subscriberItemsAfterClean": 87,
+    "processedAt": "2026-12-23T08:28:10.132Z"
   }
 }
