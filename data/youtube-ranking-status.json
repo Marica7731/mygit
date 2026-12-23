@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-23T12:41:27.698Z",
-  "runId": "51333162067",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51333162067",
+  "attemptedAt": "2026-12-23T12:51:29.576Z",
+  "runId": "51335090479",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51335090479",
   "eventName": "workflow_dispatch",
-  "headSha": "19a794d7e4b577eee0b1dfbfd9a305bb5b5103fe",
+  "headSha": "e8c8c8f09d189e6a23ef1bb74a0ed1ca815de0ab",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-23T12:34:09.967Z",
+  "lastSuccessfulGeneratedAt": "2026-12-23T12:43:44.608Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-23T12:40:58.490Z",
+    "generatedAt": "2026-12-23T12:50:56.982Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 1,
@@ -39,25 +39,40 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-23T12:40:26.744Z",
+    "generatedAt": "2026-12-23T12:50:24.837Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 187831,
+    "elapsedMs": 214723,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 139,
+    "clearedUntrustedLiveViewers": 142,
     "watchChecked": 120,
-    "watchChanged": 108,
+    "watchChanged": 110,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 0,
-    "removedExplicitDirtyLiveSamples": [],
+    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveSamples": [
+      {
+        "videoId": "fDOWR9wSnYo",
+        "title": "【感謝を込めて】2026年ラスト歌枠！冬うた・クリスマスソング特集🎅【ボイトレVTuber / みかん先生】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "fDOWR9wSnYo",
+        "title": "【感謝を込めて】2026年ラスト歌枠！冬うた・クリスマスソング特集🎅【ボイトレVTuber / みかん先生】",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      }
+    ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 138,
-    "processedAt": "2026-12-23T12:40:59.398Z"
+    "subscriberItemsAfterClean": 139,
+    "processedAt": "2026-12-23T12:50:58.057Z"
   }
 }
