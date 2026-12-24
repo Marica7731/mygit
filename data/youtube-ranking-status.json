@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-24T17:11:24.090Z",
-  "runId": "51630360799",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51630360799",
+  "attemptedAt": "2026-12-24T17:19:13.053Z",
+  "runId": "51631982188",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/51631982188",
   "eventName": "workflow_dispatch",
-  "headSha": "0c94433037bfba1c52c51ce99c2b14f277dcd2a3",
+  "headSha": "7aa1d589f9ae739353ffe5087cf199024ae19a1a",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-24T17:03:07.995Z",
+  "lastSuccessfulGeneratedAt": "2026-12-24T17:13:30.537Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-24T17:10:45.357Z",
+    "generatedAt": "2026-12-24T17:18:43.693Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
@@ -27,27 +27,27 @@
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 47,
+      "checked": 0,
+      "changed": 0,
       "failed": 0
     },
-    "rateLimited": false,
+    "rateLimited": true,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "rateLimitSource": "watch HTML",
+    "youtubeRequestsStarted": 1
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-24T17:10:16.868Z",
+    "generatedAt": "2026-12-24T17:18:42.502Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 227521,
+    "elapsedMs": 126877,
     "stoppedByRuntimeBudget": false,
     "clearedUntrustedLiveViewers": 107,
     "watchChecked": 120,
-    "watchChanged": 114,
+    "watchChanged": 0,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -57,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 123,
-    "processedAt": "2026-12-24T17:10:46.683Z"
+    "subscriberItemsAfterClean": 109,
+    "processedAt": "2026-12-24T17:18:44.091Z"
   }
 }
