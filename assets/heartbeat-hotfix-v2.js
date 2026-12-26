@@ -2,9 +2,11 @@
   const GROUP = document.body.dataset.sourceGroup || "live";
   let byId = new Map();
   let byText = new Map();
+  let refreshTimer = 0;
 
   ready(() => {
     installStyle();
+    window.ytbRankingData.onCardsChanged(scheduleRefresh);
     window.ytbRankingData.load()
       .then((data) => {
         const rows = data?.groups?.[GROUP]?.items || [];
@@ -16,6 +18,14 @@
     refresh();
     [350, 900, 1800, 3200, 5200].forEach((delay) => setTimeout(refresh, delay));
   });
+
+  function scheduleRefresh() {
+    clearTimeout(refreshTimer);
+    refreshTimer = setTimeout(() => {
+      refreshTimer = 0;
+      refresh();
+    }, 120);
+  }
 
   function refresh() {
     simplifySourceChips();
