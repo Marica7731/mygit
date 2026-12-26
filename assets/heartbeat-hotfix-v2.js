@@ -89,7 +89,7 @@
       return;
     }
 
-    const values = [shortTime(item.publishedText), duration(item.durationText)].filter(Boolean);
+    const values = [shortTime(item.publishedText), metricText(item)?.text, duration(item.durationText)].filter(Boolean);
     let node = card.querySelector(".hb-meta");
     if (!values.length) {
       node?.remove();
