@@ -90,6 +90,10 @@
     }
     if (item.statusType === "live" || item.statusType === "upcoming") return null;
     if (Number(item.viewCount) > 0) return { type: "view", text: `${compact(item.viewCount)}播放` };
+    const viewText = clean(item.viewText)
+      .replace(/\s*(?:回視聴|視聴回数|views?|次观看|次觀看)\s*$/i, "播放")
+      .replace(/\s*播放量?\s*$/i, "播放");
+    if (/[0-9０-９]/.test(viewText) && /播放$/.test(viewText)) return { type: "view", text: viewText };
     return null;
   }
 
