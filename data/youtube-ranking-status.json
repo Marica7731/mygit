@@ -1,29 +1,29 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-26T23:17:59.218Z",
-  "runId": "52022933410",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/52022933410",
+  "attemptedAt": "2026-12-26T23:27:16.093Z",
+  "runId": "52024070694",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/52024070694",
   "eventName": "workflow_dispatch",
-  "headSha": "2770cfea986853ed5a8da8d11b2ed094d6a3b16f",
+  "headSha": "a86232f2efb957a0c5ab2beb81b8297e890eb41a",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-26T23:11:08.532Z",
+  "lastSuccessfulGeneratedAt": "2026-12-26T23:21:03.718Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-26T23:17:20.411Z",
+    "generatedAt": "2026-12-26T23:26:49.226Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 2,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 2,
+      "changed": 2
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 27
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-26T23:16:51.872Z",
+    "generatedAt": "2026-12-26T23:26:16.304Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 156906,
+    "elapsedMs": 132056,
     "stoppedByRuntimeBudget": false,
     "clearedUntrustedLiveViewers": 60,
     "watchChecked": 77,
-    "watchChanged": 71,
+    "watchChanged": 70,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -57,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 78,
-    "processedAt": "2026-12-26T23:17:21.655Z"
+    "subscriberItemsAfterClean": 77,
+    "processedAt": "2026-12-26T23:26:50.056Z"
   }
 }
