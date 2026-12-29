@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "attemptedAt": "2026-12-29T01:20:04.889Z",
-  "runId": "52423218092",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/52423218092",
+  "attemptedAt": "2026-12-29T01:28:36.295Z",
+  "runId": "52424594489",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/52424594489",
   "eventName": "workflow_dispatch",
-  "headSha": "365cb75836b840c0617f719f68ab6117d3c6a4d7",
+  "headSha": "188cdef7d194fd2676d5254e9bf18b93121285db",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2026-12-29T01:13:19.589Z",
+  "lastSuccessfulGeneratedAt": "2026-12-29T01:23:22.087Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2026-12-29T01:19:28.878Z",
+    "generatedAt": "2026-12-29T01:28:01.743Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
@@ -27,27 +27,27 @@
       "changed": 0
     },
     "oembed": {
-      "checked": 24,
-      "changed": 41,
+      "checked": 0,
+      "changed": 0,
       "failed": 0
     },
-    "rateLimited": false,
+    "rateLimited": true,
     "retryAfter": "",
     "blockedUntil": "",
-    "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "rateLimitSource": "watch HTML",
+    "youtubeRequestsStarted": 1
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2026-12-29T01:19:00.398Z",
+    "generatedAt": "2026-12-29T01:28:00.499Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 156612,
+    "elapsedMs": 91709,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 64,
+    "clearedUntrustedLiveViewers": 67,
     "watchChecked": 86,
-    "watchChanged": 81,
+    "watchChanged": 0,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -57,7 +57,7 @@
     "removedExplicitDirtyLiveItems": 0,
     "removedExplicitDirtyLiveSamples": [],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 89,
-    "processedAt": "2026-12-29T01:19:30.077Z"
+    "subscriberItemsAfterClean": 82,
+    "processedAt": "2026-12-29T01:28:02.237Z"
   }
 }
