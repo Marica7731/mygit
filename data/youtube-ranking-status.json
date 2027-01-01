@@ -1,12 +1,12 @@
 {
-  "status": "success",
-  "attemptedAt": "2027-01-01T11:28:07.828Z",
-  "runId": "53131093388",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53131093388",
+  "status": "failed",
+  "attemptedAt": "2027-01-01T11:34:30.395Z",
+  "runId": "53132154687",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53132154687",
   "eventName": "workflow_dispatch",
-  "headSha": "88b42b0db862591b8e917a4b8524eeaba2b03036",
-  "message": "ranking update passed",
-  "failedStep": "",
+  "headSha": "ec5e65b857a50276515c3081b9d57007abb95e7a",
+  "message": "Install Playwright Chromium failed",
+  "failedStep": "Install Playwright Chromium",
   "lastSuccessfulGeneratedAt": "2027-01-01T11:20:11.146Z",
   "metricDetailPostProcess": {
     "generatedAt": "2027-01-01T11:27:31.266Z",
@@ -37,7 +37,17 @@
     "rateLimitSource": "",
     "youtubeRequestsStarted": 24
   },
-  "failureDiagnostics": null,
+  "failureDiagnostics": {
+    "rateLimited": false,
+    "rateLimitSource": "",
+    "retryAfter": "",
+    "blockedUntil": "",
+    "youtubeRequestsStarted": 24,
+    "candidateGeneratedAt": "2027-01-01T11:20:11.146Z",
+    "todayVideos": 566,
+    "todayWithViews": 566,
+    "todayMissingViews": 0
+  },
   "liveDetailPostProcess": {
     "generatedAt": "2027-01-01T11:27:02.774Z",
     "limit": 120,
