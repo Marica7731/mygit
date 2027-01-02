@@ -1,29 +1,29 @@
 {
   "status": "success",
-  "attemptedAt": "2027-01-02T07:52:44.399Z",
-  "runId": "53267971353",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53267971353",
+  "attemptedAt": "2027-01-02T08:02:58.390Z",
+  "runId": "53268953017",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53268953017",
   "eventName": "workflow_dispatch",
-  "headSha": "53d7dae5fd802542d1ca96fe876d91e8487c98a6",
+  "headSha": "f5e5b45bfd626b4a399052533b72f1173341c20d",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2027-01-02T07:46:02.101Z",
+  "lastSuccessfulGeneratedAt": "2027-01-02T07:56:04.615Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2027-01-02T07:52:15.141Z",
+    "generatedAt": "2027-01-02T08:02:33.222Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
-    "beforeMissing": 0,
-    "afterMissing": 0,
+    "beforeMissing": 1,
+    "afterMissing": 1,
     "api": {
       "checked": 0,
       "changed": 0
     },
     "fetch": {
-      "checked": 0,
-      "changed": 0
+      "checked": 1,
+      "changed": 1
     },
     "watch": {
-      "checked": 0,
+      "checked": 1,
       "changed": 0
     },
     "oembed": {
@@ -35,19 +35,19 @@
     "retryAfter": "",
     "blockedUntil": "",
     "rateLimitSource": "",
-    "youtubeRequestsStarted": 24
+    "youtubeRequestsStarted": 26
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2027-01-02T07:51:46.868Z",
+    "generatedAt": "2027-01-02T08:02:01.615Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 176429,
+    "elapsedMs": 188684,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 108,
-    "watchChecked": 115,
-    "watchChanged": 109,
+    "clearedUntrustedLiveViewers": 106,
+    "watchChecked": 114,
+    "watchChanged": 106,
     "channelChecked": 0,
     "channelChanged": 0
   },
@@ -73,6 +73,6 @@
     ],
     "recoveredSubscriberItems": 0,
     "subscriberItemsAfterClean": 119,
-    "processedAt": "2027-01-02T07:52:16.098Z"
+    "processedAt": "2027-01-02T08:02:34.060Z"
   }
 }
