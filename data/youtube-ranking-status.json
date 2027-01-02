@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "attemptedAt": "2027-01-02T05:32:13.786Z",
-  "runId": "53253830063",
-  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53253830063",
+  "attemptedAt": "2027-01-02T05:41:44.754Z",
+  "runId": "53254824142",
+  "runUrl": "https://github.com/Marica7731/mygit/actions/runs/53254824142",
   "eventName": "workflow_dispatch",
-  "headSha": "bcada4a75eb333e5f6faf8b3bfdc4ae6b838880c",
+  "headSha": "9a70b530faf2fbab45f7f3ff60bf89e8744e8324",
   "message": "ranking update passed",
   "failedStep": "",
-  "lastSuccessfulGeneratedAt": "2027-01-02T05:24:45.105Z",
+  "lastSuccessfulGeneratedAt": "2027-01-02T05:35:07.357Z",
   "metricDetailPostProcess": {
-    "generatedAt": "2027-01-02T05:31:39.012Z",
+    "generatedAt": "2027-01-02T05:41:16.474Z",
     "limit": 24,
     "youtubeDataApiConfigured": false,
     "beforeMissing": 0,
@@ -28,7 +28,7 @@
     },
     "oembed": {
       "checked": 24,
-      "changed": 40,
+      "changed": 39,
       "failed": 0
     },
     "rateLimited": false,
@@ -39,25 +39,40 @@
   },
   "failureDiagnostics": null,
   "liveDetailPostProcess": {
-    "generatedAt": "2027-01-02T05:31:10.615Z",
+    "generatedAt": "2027-01-02T05:40:48.246Z",
     "limit": 120,
     "channelLimit": 120,
     "maxRuntimeMs": 420000,
-    "elapsedMs": 214964,
+    "elapsedMs": 168003,
     "stoppedByRuntimeBudget": false,
-    "clearedUntrustedLiveViewers": 98,
-    "watchChecked": 115,
-    "watchChanged": 108,
+    "clearedUntrustedLiveViewers": 96,
+    "watchChecked": 111,
+    "watchChanged": 103,
     "channelChecked": 0,
     "channelChanged": 0
   },
   "liveDurationPostProcess": {
     "durationDisplayPolicy": "hidden-on-live-page",
     "clearedLiveDurationItems": 0,
-    "removedExplicitDirtyLiveItems": 0,
-    "removedExplicitDirtyLiveSamples": [],
+    "removedExplicitDirtyLiveItems": 2,
+    "removedExplicitDirtyLiveSamples": [
+      {
+        "videoId": "0FUSnzUFIbo",
+        "title": "【#歌枠】初見さん大歓迎！24時間歌枠配信中！#shorts #vtuber #vsinger",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      },
+      {
+        "videoId": "0FUSnzUFIbo",
+        "title": "【#歌枠】初見さん大歓迎！24時間歌枠配信中！#shorts #vtuber #vsinger",
+        "channelName": "みかんとボーカルノート",
+        "durationText": "",
+        "durationSeconds": null
+      }
+    ],
     "recoveredSubscriberItems": 0,
-    "subscriberItemsAfterClean": 117,
-    "processedAt": "2027-01-02T05:31:40.212Z"
+    "subscriberItemsAfterClean": 113,
+    "processedAt": "2027-01-02T05:41:17.306Z"
   }
 }
